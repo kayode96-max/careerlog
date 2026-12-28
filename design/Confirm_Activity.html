@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirm Activity — CareerLog</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="331ca813eb1eaf60===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#1D6A63',
+        'light-on-primary': '#E2FFFA',
+        'light-primary-container': '#A8F0E7',
+        'light-on-primary-container': '#045C56',
+        'light-secondary': '#4A6460',
+        'light-on-secondary': '#E2FFFA',
+        'light-secondary-container': '#CCE8E4',
+        'light-on-secondary-container': '#3D5653',
+        'light-tertiary': '#356579',
+        'light-on-tertiary': '#F3FAFF',
+        'light-tertiary-container': '#B7E7FF',
+        'light-on-tertiary-container': '#245669',
+        'light-error': '#A83836',
+        'light-on-error': '#FFF7F6',
+        'light-error-container': '#FFDAD7',
+        'light-on-error-container': '#6E0A12',
+        'light-background': '#F6FAF8',
+        'light-on-background': '#2A3433',
+        'light-surface': '#F6FAF8',
+        'light-surface-dim': '#D1DCDA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF5F3',
+        'light-surface-container': '#E7F0ED',
+        'light-surface-container-high': '#E1EAE8',
+        'light-surface-container-highest': '#D9E5E2',
+        'light-on-surface': '#2A3433',
+        'light-surface-variant': '#D9E5E2',
+        'light-on-surface-variant': '#56615F',
+        'light-outline': '#727D7B',
+        'light-outline-variant': '#C3C7C6',
+        'light-inverse-surface': '#181D1C',
+        'light-inverse-on-surface': '#EDF2F0',
+        'light-inverse-primary': '#9CD1C9',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFEDE3',
+        'light-on-warning-container': '#4D2600',
+        'light-success': '#006D30',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#C5FFCA',
+        'light-on-success-container': '#00210A',
+        'dark-primary': '#9CD1C9',
+        'dark-on-primary': '#0F4843',
+        'dark-primary-container': '#265B55',
+        'dark-on-primary-container': '#B8EEE6',
+        'dark-secondary': '#B1CCC8',
+        'dark-on-secondary': '#2C4542',
+        'dark-secondary-container': '#27403D',
+        'dark-on-secondary-container': '#A9C5C0',
+        'dark-tertiary': '#D9F2FF',
+        'dark-on-tertiary': '#2E5E72',
+        'dark-tertiary-container': '#245669',
+        'dark-on-tertiary-container': '#B7E7FF',
+        'dark-error': '#FA746F',
+        'dark-on-error': '#490006',
+        'dark-error-container': '#871F21',
+        'dark-on-error-container': '#FFDAD7',
+        'dark-background': '#0E1514',
+        'dark-on-background': '#DCE8E5',
+        'dark-surface': '#0E1514',
+        'dark-surface-dim': '#0A0F0E',
+        'dark-surface-bright': '#242E2D',
+        'dark-surface-container-lowest': '#131B1A',
+        'dark-surface-container-low': '#192120',
+        'dark-surface-container': '#1D2826',
+        'dark-surface-container-high': '#242E2D',
+        'dark-surface-container-highest': '#2C3130',
+        'dark-on-surface': '#DCE8E5',
+        'dark-surface-variant': '#1D2826',
+        'dark-on-surface-variant': '#A2ADAB',
+        'dark-outline': '#6D7876',
+        'dark-outline-variant': '#3F4A48',
+        'dark-inverse-surface': '#F6FAF8',
+        'dark-inverse-on-surface': '#2A3433',
+        'dark-inverse-primary': '#1D6A63',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-success': '#79DB8D',
+        'dark-on-success': '#003916',
+        'dark-success-container': '#005323',
+        'dark-on-success-container': '#95F8A7',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+  <script>
+    function toggleSkillChip(btn) {
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      const icon = btn.querySelector('.chip-icon');
+      if (!pressed) {
+        btn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 min-h-[36px] rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md transition-colors duration-state-change';
+        icon.textContent = 'check';
+      } else {
+        btn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 min-h-[36px] rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change';
+        icon.textContent = 'add';
+      }
+    }
+    function addCustomSkill() {
+      const input = document.getElementById('new-skill-input');
+      const val = input.value.trim();
+      if (!val) return;
+      const list = document.getElementById('skill-chip-list');
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.setAttribute('aria-pressed', 'true');
+      btn.onclick = function() { toggleSkillChip(btn); };
+      btn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 min-h-[36px] rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md transition-colors duration-state-change';
+      btn.innerHTML = '<span class="material-symbols-outlined text-[16px] chip-icon" aria-hidden="true">check</span><span>' + val.replace(/</g, '&lt;') + '</span>';
+      list.insertBefore(btn, document.getElementById('add-skill-wrapper'));
+      input.value = '';
+    }
+    function selectPlatform(choice) {
+      const btn = document.getElementById('confirm-save-btn');
+      const label = btn.querySelector('[data-design-text-token="label-lg"]');
+      if (choice === 'cv') {
+        label.textContent = 'Save to CV only';
+        btn.href = '../activities/Activities.html';
+      } else {
+        label.textContent = 'Save & review draft';
+        btn.href = '../draft-review/DraftReview.html';
+      }
+    }
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Focused Task Flow Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-2xl mx-auto px-gutter-md h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+        </a>
+        <h1 class="font-title text-title-md" data-design-text-token="title-md">Confirm activity</h1>
+        <button type="button" onclick="document.documentElement.classList.toggle(&#39;dark&#39;)" aria-label="Toggle theme" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">contrast</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-2xl w-full mx-auto px-gutter-md py-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Source Evidence Pill -->
+      <div class="flex items-center justify-between gap-gutter-sm p-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary shrink-0" aria-hidden="true">description</span>
+          <span class="font-body text-body-sm truncate" data-design-text-token="body-sm">Extracted from AWS_Certificate.pdf</span>
+        </div>
+        <span class="font-label text-label-sm text-light-success dark:text-dark-success shrink-0" data-design-text-token="label-sm">Ready</span>
+      </div>
+
+      <!-- Editable Extracted Fields -->
+      <section class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
+        <h2 class="font-title text-title-md" data-design-text-token="title-md">Activity details</h2>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Title</span>
+          <input type="text" value="AWS Certified Cloud Practitioner" class="w-full px-gutter-md py-2.5 min-h-[44px] rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Type</span>
+            <select class="w-full px-gutter-md py-2.5 min-h-[44px] rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary">
+              <option selected>Certificate</option>
+              <option>Course</option>
+              <option>Event</option>
+              <option>Project</option>
+              <option>Job</option>
+              <option>Award</option>
+              <option>Volunteering</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Date</span>
+            <input type="date" value="2026-12-14" class="w-full px-gutter-md py-2.5 min-h-[44px] rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-body-md tabular-nums focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Organization / Issuer</span>
+          <input type="text" value="Amazon Web Services" class="w-full px-gutter-md py-2.5 min-h-[44px] rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md" data-design-text-token="label-md">CV summary bullet</span>
+          <textarea rows="3" class="w-full p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary">Earned AWS Certified Cloud Practitioner credential, demonstrating foundational knowledge of cloud architecture, IAM security, and cost optimization.</textarea>
+        </label>
+      </section>
+
+      <!-- Skill Chips to Toggle & Add Skill -->
+      <section class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
+        <div>
+          <h2 class="font-title text-title-md" data-design-text-token="title-md">Skills to link</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Tap to include or exclude from your Skills record.</p>
+        </div>
+
+        <div id="skill-chip-list" class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" aria-pressed="true" onclick="toggleSkillChip(this)" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 min-h-[36px] rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px] chip-icon" aria-hidden="true">check</span>
+            <span data-design-text-token="label-md">Cloud Architecture</span>
+          </button>
+
+          <button type="button" aria-pressed="true" onclick="toggleSkillChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 min-h-[36px] rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px] chip-icon" aria-hidden="true">check</span>
+            <span data-design-text-token="label-md">AWS IAM</span>
+          </button>
+
+          <button type="button" aria-pressed="true" onclick="toggleSkillChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 min-h-[36px] rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px] chip-icon" aria-hidden="true">check</span>
+            <span data-design-text-token="label-md">Cloud Security</span>
+          </button>
+
+          <button type="button" aria-pressed="false" onclick="toggleSkillChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 min-h-[36px] rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px] chip-icon" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Billing &amp; Pricing</span>
+          </button>
+
+          <div id="add-skill-wrapper" class="flex items-center gap-gutter-xs w-full sm:w-auto mt-1 sm:mt-0">
+            <input id="new-skill-input" type="text" placeholder="Add skill..." class="px-gutter-md py-1.5 min-h-[36px] w-36 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-body-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+            <button type="button" onclick="addCustomSkill()" class="inline-flex items-center gap-1 px-gutter-md py-1.5 min-h-[36px] rounded-full border border-dashed border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary font-label text-label-md hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-md">Add</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Platform Choice -->
+      <section class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
+        <div>
+          <h2 class="font-title text-title-md" data-design-text-token="title-md">Where should we prepare this?</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Drafts are saved privately for you to review—nothing posts automatically.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+          <label class="flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-primary dark:border-dark-primary bg-light-primary-container/30 dark:bg-dark-primary-container/30 cursor-pointer">
+            <input type="radio" name="platform" value="linkedin" checked onchange="selectPlatform(&#39;linkedin&#39;)" class="text-light-primary focus:ring-light-primary">
+            <div>
+              <p class="font-label text-label-lg" data-design-text-token="label-lg">LinkedIn</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">CV + post draft</p>
+            </div>
+          </label>
+
+          <label class="flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant cursor-pointer hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+            <input type="radio" name="platform" value="x" onchange="selectPlatform(&#39;x&#39;)" class="text-light-primary focus:ring-light-primary">
+            <div>
+              <p class="font-label text-label-lg" data-design-text-token="label-lg">X</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">CV + short draft</p>
+            </div>
+          </label>
+
+          <label class="flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant cursor-pointer hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+            <input type="radio" name="platform" value="cv" onchange="selectPlatform(&#39;cv&#39;)" class="text-light-primary focus:ring-light-primary">
+            <div>
+              <p class="font-label text-label-lg" data-design-text-token="label-lg">CV only</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">No social draft</p>
+            </div>
+          </label>
+        </div>
+      </section>
+
+      <!-- Save CTA -->
+      <div class="pb-gutter-xl">
+        <a id="confirm-save-btn" href="../draft-review/DraftReview.html" class="inline-flex items-center justify-center gap-gutter-sm w-full px-gutter-lg py-3.5 min-h-[48px] rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Save &amp; review draft</span>
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

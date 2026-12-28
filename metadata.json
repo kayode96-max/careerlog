@@ -1,0 +1,6 @@
+{
+  "name": "CareerLog",
+  "description": "Turn everyday wins into an updated CV and social posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

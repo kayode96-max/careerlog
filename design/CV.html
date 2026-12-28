@@ -1,0 +1,362 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — CareerLog</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="331ca813eb1eaf60===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#1D6A63',
+        'light-on-primary': '#E2FFFA',
+        'light-primary-container': '#A8F0E7',
+        'light-on-primary-container': '#045C56',
+        'light-secondary': '#4A6460',
+        'light-on-secondary': '#E2FFFA',
+        'light-secondary-container': '#CCE8E4',
+        'light-on-secondary-container': '#3D5653',
+        'light-tertiary': '#356579',
+        'light-on-tertiary': '#F3FAFF',
+        'light-tertiary-container': '#B7E7FF',
+        'light-on-tertiary-container': '#245669',
+        'light-error': '#A83836',
+        'light-on-error': '#FFF7F6',
+        'light-error-container': '#FFDAD7',
+        'light-on-error-container': '#6E0A12',
+        'light-background': '#F6FAF8',
+        'light-on-background': '#2A3433',
+        'light-surface': '#F6FAF8',
+        'light-surface-dim': '#D1DCDA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF5F3',
+        'light-surface-container': '#E7F0ED',
+        'light-surface-container-high': '#E1EAE8',
+        'light-surface-container-highest': '#D9E5E2',
+        'light-on-surface': '#2A3433',
+        'light-surface-variant': '#D9E5E2',
+        'light-on-surface-variant': '#56615F',
+        'light-outline': '#727D7B',
+        'light-outline-variant': '#C3C7C6',
+        'light-inverse-surface': '#181D1C',
+        'light-inverse-on-surface': '#EDF2F0',
+        'light-inverse-primary': '#9CD1C9',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFEDE3',
+        'light-on-warning-container': '#4D2600',
+        'light-success': '#006D30',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#C5FFCA',
+        'light-on-success-container': '#00210A',
+        'dark-primary': '#9CD1C9',
+        'dark-on-primary': '#0F4843',
+        'dark-primary-container': '#265B55',
+        'dark-on-primary-container': '#B8EEE6',
+        'dark-secondary': '#B1CCC8',
+        'dark-on-secondary': '#2C4542',
+        'dark-secondary-container': '#27403D',
+        'dark-on-secondary-container': '#A9C5C0',
+        'dark-tertiary': '#D9F2FF',
+        'dark-on-tertiary': '#2E5E72',
+        'dark-tertiary-container': '#245669',
+        'dark-on-tertiary-container': '#B7E7FF',
+        'dark-error': '#FA746F',
+        'dark-on-error': '#490006',
+        'dark-error-container': '#871F21',
+        'dark-on-error-container': '#FFDAD7',
+        'dark-background': '#0E1514',
+        'dark-on-background': '#DCE8E5',
+        'dark-surface': '#0E1514',
+        'dark-surface-dim': '#0A0F0E',
+        'dark-surface-bright': '#242E2D',
+        'dark-surface-container-lowest': '#131B1A',
+        'dark-surface-container-low': '#192120',
+        'dark-surface-container': '#1D2826',
+        'dark-surface-container-high': '#242E2D',
+        'dark-surface-container-highest': '#2C3130',
+        'dark-on-surface': '#DCE8E5',
+        'dark-surface-variant': '#1D2826',
+        'dark-on-surface-variant': '#A2ADAB',
+        'dark-outline': '#6D7876',
+        'dark-outline-variant': '#3F4A48',
+        'dark-inverse-surface': '#F6FAF8',
+        'dark-inverse-on-surface': '#2A3433',
+        'dark-inverse-primary': '#1D6A63',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-success': '#79DB8D',
+        'dark-on-success': '#003916',
+        'dark-success-container': '#005323',
+        'dark-on-success-container': '#95F8A7',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+  <script>
+    function toggleCvSection(sectionId, checkbox) {
+      document.getElementById(sectionId).hidden = !checkbox.checked;
+    }
+    function showDownloadNotice(format) {
+      const toast = document.getElementById('cv-toast');
+      document.getElementById('cv-toast-text').textContent = 'Preparing Maya_Lin_CV.' + format + ' for download...';
+      toast.hidden = false;
+    }
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col md:flex-row">
+    <!-- Desktop Sidebar (shared shell) -->
+    <aside class="hidden md:flex md:flex-col md:w-60 md:shrink-0 min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-r border-light-outline-variant dark:border-dark-outline-variant p-gutter-md justify-between">
+      <div class="flex flex-col gap-gutter-lg">
+        <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm px-gutter-sm py-1">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_stories</span>
+          </span>
+          <span class="font-headline text-title-lg" data-design-text-token="title-lg">CareerLog</span>
+        </a>
+        <nav aria-label="Primary" class="flex flex-col gap-gutter-xs">
+          <a href="../home/Home.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../activities/Activities.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">timeline</span>
+            <span data-design-text-token="label-lg">Activities</span>
+          </a>
+          <a href="../draft-review/DraftReview.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">Drafts</span>
+          </a>
+          <a href="../cv/CV.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg">CV</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">ML</span>
+        <div class="min-w-0">
+          <p class="font-label text-label-lg truncate" data-design-text-token="label-lg">Maya Lin</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="body-sm">@mayalin_dev</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 bg-light-surface/95 dark:bg-dark-surface/95 border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="max-w-3xl mx-auto px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+          <h1 class="font-headline text-title-lg" data-design-text-token="title-lg">CV</h1>
+          <button type="button" onclick="document.documentElement.classList.toggle(&#39;dark&#39;)" aria-label="Toggle theme" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">contrast</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 max-w-3xl w-full mx-auto px-gutter-md py-gutter-lg pb-24 md:pb-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Toast -->
+        <div id="cv-toast" hidden role="status" class="flex items-center justify-between gap-gutter-sm p-gutter-md rounded-lg bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+          <span id="cv-toast-text" class="font-label text-label-lg" data-design-text-token="label-lg"></span>
+          <button type="button" onclick="this.parentElement.hidden = true" aria-label="Dismiss" class="material-symbols-outlined text-[18px]">close</button>
+        </div>
+
+        <!-- Download Buttons -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="showDownloadNotice(&#39;pdf&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 min-h-[48px] rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">picture_as_pdf</span>
+            <span data-design-text-token="label-lg">Download PDF</span>
+          </button>
+          <button type="button" onclick="showDownloadNotice(&#39;docx&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 min-h-[48px] rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">article</span>
+            <span data-design-text-token="label-lg">Download Word</span>
+          </button>
+        </div>
+
+        <!-- Choose Sections -->
+        <section class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
+          <h2 class="font-title text-title-md" data-design-text-token="title-md">Sections to include</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm">
+            <label class="flex items-center gap-gutter-xs cursor-pointer">
+              <input type="checkbox" checked onchange="toggleCvSection(&#39;cv-sec-experience&#39;, this)" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md" data-design-text-token="body-md">Experience</span>
+            </label>
+            <label class="flex items-center gap-gutter-xs cursor-pointer">
+              <input type="checkbox" checked onchange="toggleCvSection(&#39;cv-sec-projects&#39;, this)" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md" data-design-text-token="body-md">Projects</span>
+            </label>
+            <label class="flex items-center gap-gutter-xs cursor-pointer">
+              <input type="checkbox" checked onchange="toggleCvSection(&#39;cv-sec-certs&#39;, this)" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md" data-design-text-token="body-md">Certificates</span>
+            </label>
+            <label class="flex items-center gap-gutter-xs cursor-pointer">
+              <input type="checkbox" checked onchange="toggleCvSection(&#39;cv-sec-skills&#39;, this)" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md" data-design-text-token="body-md">Skills</span>
+            </label>
+            <label class="flex items-center gap-gutter-xs cursor-pointer">
+              <input type="checkbox" checked onchange="toggleCvSection(&#39;cv-sec-volunteering&#39;, this)" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md" data-design-text-token="body-md">Volunteering</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Live CV Preview -->
+        <section aria-label="Live CV preview" class="flex flex-col gap-gutter-md p-gutter-lg sm:p-gutter-xl rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="pb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+            <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Maya Lin</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+              San Francisco, CA · maya.lin@university.edu · B.S. Computer Science ’27
+            </p>
+          </div>
+
+          <div id="cv-sec-experience" class="flex flex-col gap-gutter-xs">
+            <h3 class="font-label text-label-md text-light-primary dark:text-dark-primary uppercase tracking-wider" data-design-text-token="label-md">Experience</h3>
+            <div>
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <p class="font-title text-title-md" data-design-text-token="title-md">Backend Engineering Intern · Northstar Labs</p>
+                <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">Summer 2026</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Reduced queue retry latency by 28% across Python worker services and wrote integration tests for billing webhooks.
+              </p>
+            </div>
+          </div>
+
+          <div id="cv-sec-projects" class="flex flex-col gap-gutter-xs">
+            <h3 class="font-label text-label-md text-light-primary dark:text-dark-primary uppercase tracking-wider" data-design-text-token="label-md">Projects</h3>
+            <div>
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <p class="font-title text-title-md" data-design-text-token="title-md">Campus Transit Tracker</p>
+                <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">Nov 2026</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Built a real-time shuttle arrival web app using GTFS feeds and React, serving 340+ students during finals week.
+              </p>
+            </div>
+          </div>
+
+          <div id="cv-sec-certs" class="flex flex-col gap-gutter-xs">
+            <h3 class="font-label text-label-md text-light-primary dark:text-dark-primary uppercase tracking-wider" data-design-text-token="label-md">Certificates</h3>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <p class="font-body text-body-md" data-design-text-token="body-md">AWS Certified Cloud Practitioner — Amazon Web Services</p>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">Dec 2026</span>
+            </div>
+          </div>
+
+          <div id="cv-sec-skills" class="flex flex-col gap-gutter-xs">
+            <h3 class="font-label text-label-md text-light-primary dark:text-dark-primary uppercase tracking-wider" data-design-text-token="label-md">Skills</h3>
+            <p class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-sm">
+              Python · SQL · Cloud Architecture · AWS IAM · React &amp; TypeScript · REST APIs
+            </p>
+          </div>
+
+          <div id="cv-sec-volunteering" class="flex flex-col gap-gutter-xs">
+            <h3 class="font-label text-label-md text-light-primary dark:text-dark-primary uppercase tracking-wider" data-design-text-token="label-md">Volunteering</h3>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <p class="font-body text-body-md" data-design-text-token="body-md">Intro to Python Workshop Mentor — CodeForAll SF</p>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">Oct 2026</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Tab Bar (shared shell) -->
+    <nav aria-label="Mobile navigation" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="grid grid-cols-5 h-16">
+        <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../activities/Activities.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">timeline</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Activities</span>
+        </a>
+        <a href="../draft-review/DraftReview.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">edit_note</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Drafts</span>
+        </a>
+        <a href="../cv/CV.html" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">description</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">CV</span>
+        </a>
+        <a href="../settings/Settings.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">settings</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Settings</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>
